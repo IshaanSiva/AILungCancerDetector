@@ -1,0 +1,11 @@
+Test accuracy: 0.9280
+
+                              precision    recall  f1-score   support
+
+         Lung Adenocarcinoma     0.9226    0.8580    0.8891      1000
+                 Lung Normal     0.9861    0.9920    0.9890      1000
+Lung Squamous Cell Carcinoma     0.8778    0.9340    0.9050      1000
+
+                    accuracy                         0.9280      3000
+                   macro avg     0.9288    0.9280    0.9277      3000
+                weighted avg     0.9288    0.9280    0.9277      3000
